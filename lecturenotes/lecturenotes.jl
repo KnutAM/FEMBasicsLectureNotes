@@ -993,7 +993,7 @@ Which is called the **divergence theorem**.
 # ╔═╡ b1999d4a-3111-4203-ab1c-173905f06d80
 md"""
 ### Strong form
-Consider an arbitrary part of a body ``\Omega``. The energy balance is then,
+Consider an arbitrary part of a body ``\Omega`` (with a constant thickness, $t$, such that $\mathrm{d}\Omega = t \mathrm{d}A$). The energy balance is then,
 ```math
 \underbrace{\int_\Omega \dot{e}\ \mathrm{d}\Omega}_{\text{Internal energy change}} = \underbrace{\int_\Omega h\ \mathrm{d}\Omega}_{\text{Volumetric heat supply}} - \underbrace{\int_\Gamma \underline{q}\cdot\underline{n}\ \mathrm{d}\Gamma}_{\text{Boundary heat loss}}
 ```
@@ -2957,7 +2957,7 @@ PlutoUI = "~0.7.72"
 PLUTO_MANIFEST_TOML_CONTENTS = """
 # This file is machine-generated - editing it directly is not advised
 
-julia_version = "1.13.2"
+julia_version = "1.13.4"
 manifest_format = "2.1"
 project_hash = "9ee2a05719d0613131abccfdc06562be9a018858"
 
@@ -4054,7 +4054,7 @@ version = "0.3.4"
 
 [[deps.MozillaCACerts_jll]]
 uuid = "14a3606d-f60d-562e-9121-12d972cd8159"
-version = "2026.8.13"
+version = "2026.11.5"
 
 [[deps.NaNMath]]
 deps = ["OpenLibm_jll"]
@@ -4127,7 +4127,7 @@ version = "0.3.29+0"
 [[deps.OpenBLAS_jll]]
 deps = ["Artifacts", "CompilerSupportLibraries_jll", "Libdl"]
 uuid = "4536629a-c528-5b80-bd46-f80d51c5b363"
-version = "0.3.30+0"
+version = "0.3.30+1"
 
 [[deps.OpenEXR]]
 deps = ["Colors", "FileIO", "OpenEXR_jll"]
@@ -4176,7 +4176,7 @@ version = "1.8.1"
 [[deps.PCRE2_jll]]
 deps = ["Artifacts", "Libdl"]
 uuid = "efcefdf7-47ab-520b-bdef-62a2eaa19f15"
-version = "10.46.0+0"
+version = "10.47.0+0"
 
 [[deps.PDMats]]
 deps = ["LinearAlgebra", "SparseArrays", "SuiteSparse"]
@@ -4867,7 +4867,7 @@ version = "2022.0.0+1"
 [[deps.p7zip_jll]]
 deps = ["Artifacts", "CompilerSupportLibraries_jll", "Libdl"]
 uuid = "3f19e933-33d8-53b3-aaab-bd5110c3b7a0"
-version = "17.8.3+0"
+version = "17.8.5+0"
 
 [[deps.x264_jll]]
 deps = ["Artifacts", "JLLWrappers", "Libdl"]
