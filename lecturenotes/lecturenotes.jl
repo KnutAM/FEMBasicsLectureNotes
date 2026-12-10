@@ -2489,7 +2489,7 @@ and we will do this by taking the sum over all facets, just as for the scalar he
 ```math
 \underline{t} = \underline{t}_\mathrm{f} + t_\mathrm{n}\ \underline{n}
 ```
-by using the normalized normal vector, ``\underline{n} = \underline{n}_\mathrm{w} / ||\underline{n}_\mathrm{n}||``. This simplifies applying e.g. a pressure load, where the traction is normal to the surface. Having calculated this, we can now simply use the same procedure as for scalar problems to approximate the integral numerically, although with the same adaptations as for the assembly of an element (i.e. calculating the vectorized shape values based on the scalar ones).
+by using the normalized normal vector, ``\underline{n} = \underline{n}_\mathrm{w} / ||\underline{n}_\mathrm{w}||``. This simplifies applying e.g. a pressure load, where the traction is normal to the surface. Having calculated this, we can now simply use the same procedure as for scalar problems to approximate the integral numerically, although with the same adaptations as for the assembly of an element (i.e. calculating the vectorized shape values based on the scalar ones).
 """
 
 # ╔═╡ c144eb46-727a-428c-b2a1-f7ce63f2be7a
