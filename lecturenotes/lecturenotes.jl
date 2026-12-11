@@ -1792,11 +1792,6 @@ To describe a distributed load acting on a surface, we need to define the tracti
 \underline{t} := \lim_{A\rightarrow 0} \frac{\underline{F}}{A}
 ```
 The surface that we consider can be either a physical surface of a body, or we can create an imaginary surface inside a continuum by cutting it and considering the internal forces acting on this surface. The latter is illustrated by cutting the potato-shaped body below with a plane having the normal vector $\underline{n}$.
-To describe a distributed load acting on a surface, we need to define the traction, ``\underline{t}``, as the force per area. In general, the traction is not constant, and is defined as the ratio between the force, ``\underline{F}``, acting on a small patch with area ``A``, as we let the patch size go to zero, specifically
-```math
-\underline{t} := \lim_{A\rightarrow 0} \frac{\underline{F}}{A}
-```
-The surface that we consider can be either a physical surface of a body, or we can create an imaginary surface inside a continuum by cutting it and considering the internal forces acting on this surface. The latter is illustrated by cutting the potato-shaped body below with a plane having the normal vector ``\underline{n}``.
 """
 
 # ╔═╡ 4167e37d-b9e2-484f-935c-729e0507630b
